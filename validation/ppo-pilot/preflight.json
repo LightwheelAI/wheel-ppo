@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "versions": {
+    "isaaclab": "3.0.0b2",
+    "isaacsim": "6.0.1.0",
+    "isaacsim-example": "6.0.1.0",
+    "isaacsim-test": "6.0.1.0",
+    "newton": "1.4.0",
+    "warp-lang": "1.17.0",
+    "mujoco": "3.10.0",
+    "mujoco-warp": "3.10.0.3",
+    "newton-usd-schemas": "0.4.1",
+    "torch": "2.10.0+cu128",
+    "onnxruntime": "1.27.0",
+    "coacd": "1.0.7"
+  },
+  "verified_asset_files": 79,
+  "gpu_checked": true,
+  "cuda": "12.8",
+  "cudnn": 91002,
+  "convolution_forward_backward": true
+}

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "weights": {
+    "reach": 0.10,
+    "lift": 0.15,
+    "carry": 0.15,
+    "align": 0.15,
+    "turn": 0.20,
+    "withdraw": 0.25
+  },
+  "extra_gates": {}
+}

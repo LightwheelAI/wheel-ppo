@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "method": "pxr.UsdUtils.ComputeAllDependencies on each task USD entry point",
+  "renderer_mdl_modules": "provided by the tested Isaac Sim renderer",
+  "entries": {
+    "assets/WorkshopWheel/robot/g1_sharpa_floating.usda": {
+      "layers": 3,
+      "assets": 0,
+      "external_files": [],
+      "renderer_modules": [
+        "OmniPBR.mdl",
+        "OmniSurface.mdl"
+      ],
+      "unexpected_unresolved": []
+    },
+    "assets/ZAIWheelLug/background.usd": {
+      "layers": 4,
+      "assets": 53,
+      "external_files": [],
+      "renderer_modules": [
+        "OmniGlass.mdl"
+      ],
+      "unexpected_unresolved": []
+    },
+    "assets/ZAIWheelLug/tool.usd": {
+      "layers": 1,
+      "assets": 0,
+      "external_files": [],
+      "renderer_modules": [],
+      "unexpected_unresolved": []
+    },
+    "assets/ZAIWheelLug/screw.usd": {
+      "layers": 1,
+      "assets": 0,
+      "external_files": [],
+      "renderer_modules": [],
+      "unexpected_unresolved": []
+    }
+  }
+}

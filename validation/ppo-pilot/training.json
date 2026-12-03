@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "task_mode": "wrench",
+  "steps": 7680,
+  "num_envs": 8,
+  "collect_s": 549.5414235293865,
+  "optimizer_s": 2.2306652665138245,
+  "wall_s": 551.7720887959003,
+  "transitions_per_s": 13.918790304815182,
+  "rollout_transitions_per_s": 13.975288615507463,
+  "changed_parameter_tensors": 17,
+  "finite_parameters": true,
+  "bridge": "gpu_tensor",
+  "observation_device": "cuda:0",
+  "storage_device": "cuda:0",
+  "training_boundary_cpu_roundtrips": 0,
+  "observation_storage_bytes": 118409216,
+  "actor_inputs": [
+    "rgb",
+    "proprio"
+  ],
+  "critic_inputs": [
+    "rgb",
+    "proprio"
+  ],
+  "terminations": 3,
+  "timeouts": 0,
+  "losses": [
+    0.05965810641646385,
+    0.017043165862560272,
+    -102.63914489746094
+  ],
+  "task_success_claim": false,
+  "warmup": "one rollout and optimizer update, excluded from timing",
+  "physics_dt_s": 0.001,
+  "control_dt_s": 0.02,
+  "scope": "Small visual PPO; not GR00T; Homie CPU inference unchanged"
+}

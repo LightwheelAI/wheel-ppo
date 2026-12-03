@@ -1,0 +1,56 @@
+{
+  "steps": 6731,
+  "simulated_s": 134.62,
+  "completed": true,
+  "actions_sha256": "2bf198c41cfd18a3444e1c5f3d9272456db15d3fbdaaac0be09665dbaa85c927",
+  "physics_dt": 0.001,
+  "control_dt": 0.02,
+  "validation": {
+    "passed": true,
+    "checks": {
+      "upright": true,
+      "feet_do_not_tunnel_through_floor": true,
+      "pickup_lift_at_least_8_cm": true,
+      "carried_at_least_15_cm": true,
+      "both_feet_lift": true,
+      "alternating_support": true,
+      "grip_point_drift_under_20_mm": true,
+      "grip_rotation_under_15_degrees": true,
+      "socket_engaged_within_4_mm": true,
+      "screw_rotation_and_pitch": true,
+      "socket_withdrawn_at_least_4_cm": true,
+      "facing_wheel_during_engagement": true
+    },
+    "screw_motion": {
+      "angle_deg": -32.54399153689422,
+      "axial_m": -0.00011731375117742433,
+      "lateral_m": 0.00010956100742129591,
+      "pitch_residual_m": 1.8286213559634922e-05,
+      "tilt_deg": 0.028023063425962762,
+      "rotation_and_pitch_passed": true
+    },
+    "max_grip_drift_m": 0.006870165566126618,
+    "max_grip_rotation_deg": 12.794786387472751,
+    "grip_rotation_reference_time_s": 39.54,
+    "max_rotation_since_pickup_deg": 13.475622884357822,
+    "pickup_time_s": 27.16,
+    "carried_distance_m": 0.5588009635968905,
+    "turn_angle_rad": 0.12795810109532985,
+    "foot_lift_range_m": [
+      0.04292669519782066,
+      0.03683823347091675
+    ],
+    "single_support_samples": [
+      354,
+      410
+    ],
+    "engagement_min_error_m": 0.0012230711371012135,
+    "final_socket_clearance_m": 0.046465163294742776,
+    "max_tilt_rad": 0.14708834774482477,
+    "minimum_sole_height_m": -0.0055629064050058295,
+    "maximum_work_heading_error_deg": 3.0845578923959516
+  },
+  "rl_success_held": true,
+  "rl_failure": false,
+  "scope": "Complete fixed-action simulator replay"
+}
